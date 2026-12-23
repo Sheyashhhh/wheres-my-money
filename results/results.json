@@ -1,0 +1,170 @@
+{
+ "totals": {
+  "trips": 7065,
+  "events": 86581,
+  "claims_timed": 4054,
+  "median_days": 21.729861111111113,
+  "p90_days": 66.71687500000002,
+  "share_rejected": 0.2343364578194376
+ },
+ "waits": [
+  {
+   "stage": "d_traveller",
+   "mean_days": 18.97973743353614,
+   "median_days": 7.6618055555555555,
+   "p90_days": 46.73145833333335,
+   "share_of_wait": 0.5740348011468474
+  },
+  {
+   "stage": "d_payment",
+   "mean_days": 6.803010229951215,
+   "median_days": 5.332638888888889,
+   "p90_days": 12.511111111111111,
+   "share_of_wait": 0.20575440720532864
+  },
+  {
+   "stage": "d_approval",
+   "mean_days": 4.89858147645673,
+   "median_days": 2.0822916666666664,
+   "p90_days": 11.031250000000002,
+   "share_of_wait": 0.14815569781122995
+  },
+  {
+   "stage": "d_rework",
+   "mean_days": 2.3824108904785426,
+   "median_days": 0.0,
+   "p90_days": 6.7645138888888905,
+   "share_of_wait": 0.07205509383651874
+  }
+ ],
+ "rework": [
+  {
+   "was_rejected": false,
+   "claims": 3104,
+   "median_days_after_submitting": 9.082291666666666,
+   "median_rework_days": 0.0
+  },
+  {
+   "was_rejected": true,
+   "claims": 950,
+   "median_days_after_submitting": 15.280902777777778,
+   "median_rework_days": 5.098958333333334
+  }
+ ],
+ "reminders": {
+  "share_over_30_days": 0.18697582634435125,
+  "share_reminded": 0.07819437592501233,
+  "median_days_to_file": 7.6618055555555555
+ },
+ "whatif": [
+  {
+   "change": "File within 14 days of getting home",
+   "days_saved_per_claim": 10.676948521350647,
+   "claims_touched": 0.3482979773063641
+  },
+  {
+   "change": "Pay within 1 day of approval",
+   "days_saved_per_claim": 5.803691998300726,
+   "claims_touched": 0.9990133201776024
+  },
+  {
+   "change": "Approve within 3 days",
+   "days_saved_per_claim": 3.108607068464624,
+   "claims_touched": 0.4410458806117415
+  },
+  {
+   "change": "Catch mistakes before submitting",
+   "days_saved_per_claim": 2.3824108904785426,
+   "claims_touched": 0.2343364578194376
+  }
+ ],
+ "paths": [
+  {
+   "path": "SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > FINAL APPROVED SUPERVISOR",
+   "claims": 1537,
+   "share": 0.37913172175629006
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > APPROVED BUDGET OWNER > FINAL APPROVED SUPERVISOR",
+   "claims": 765,
+   "share": 0.18870251603354712
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > FINAL APPROVED SUPERVISOR",
+   "claims": 403,
+   "share": 0.09940799210656143
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > REJECTED ADMINISTRATION > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > FINAL APPROVED SUPERVISOR",
+   "claims": 364,
+   "share": 0.0897878638381845
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > APPROVED PRE APPROVER > FINAL APPROVED SUPERVISOR",
+   "claims": 279,
+   "share": 0.06882091761223483
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > REJECTED ADMINISTRATION > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > APPROVED BUDGET OWNER > FINAL APPROVED SUPERVISOR",
+   "claims": 244,
+   "share": 0.06018746916625555
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > REJECTED ADMINISTRATION > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > REJECTED ADMINISTRATION > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > FINAL APPROVED SUPERVISOR",
+   "claims": 57,
+   "share": 0.014060187469166256
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > REJECTED ADMINISTRATION > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > REJECTED ADMINISTRATION > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > APPROVED BUDGET OWNER > FINAL APPROVED SUPERVISOR",
+   "claims": 57,
+   "share": 0.014060187469166256
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > APPROVED SUPERVISOR > FINAL APPROVED DIRECTOR",
+   "claims": 48,
+   "share": 0.011840157868771583
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > APPROVED SUPERVISOR > FINAL APPROVED DIRECTOR",
+   "claims": 45,
+   "share": 0.01110014800197336
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > REJECTED PRE APPROVER > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > APPROVED PRE APPROVER > FINAL APPROVED SUPERVISOR",
+   "claims": 42,
+   "share": 0.010360138135175136
+  },
+  {
+   "path": "SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > REJECTED SUPERVISOR > REJECTED EMPLOYEE > SUBMITTED EMPLOYEE > APPROVED ADMINISTRATION > FINAL APPROVED SUPERVISOR",
+   "claims": 24,
+   "share": 0.0059200789343857915
+  }
+ ],
+ "weekday": [
+  {
+   "day": "Monday",
+   "n": 1,
+   "payments": 1680
+  },
+  {
+   "day": "Tuesday",
+   "n": 2,
+   "payments": 33
+  },
+  {
+   "day": "Wednesday",
+   "n": 3,
+   "payments": 1
+  },
+  {
+   "day": "Thursday",
+   "n": 4,
+   "payments": 2338
+  },
+  {
+   "day": "Friday",
+   "n": 5,
+   "payments": 2
+  }
+ ]
+}

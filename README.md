@@ -2,6 +2,10 @@
 
 **You got home from a work trip. Why does the refund take three weeks?**
 
+![Bar chart of the average days a claim spends at each stage. Nobody has filed the claim yet: 19 days. Approved, waiting to be paid: 7. Waiting for someone to approve it: 5. Sent back, being fixed: 2.](chart.png)
+
+The bars are averages and add up to 33 days, because a few claims drag on for months. The typical claim takes 22.
+
 Process mining on a real event log: 7,065 trips and 86,581 steps from a Dutch university, 2016 to 2021 timestamps. 4,054 simple claims could be timed from the end of the trip to payment.
 
 ## Where the time goes
@@ -42,6 +46,7 @@ These are ceilings. They hold everything else as it happened, and nobody complie
     pip install -r requirements.txt
     # put PermitLog.xes.gz from the link below in data/
     python build.py
+    python chart.py      # redraws the picture
     python -m pytest tests
 
 ## Limits
